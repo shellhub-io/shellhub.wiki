@@ -1,4 +1,4 @@
-# ShellHub wiki!
+# ShellHub
 
 ## General project guidelines
 
