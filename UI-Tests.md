@@ -23,7 +23,7 @@ This section was created to present the items and standards that should be consi
 
 - When it is necessary to create another context (wrapper) to test different items, specify what has been modified in the test name. In the example, you can check the idea used;
 
-```javascript=
+```javascript
 it('Renders the template with components - device offline', async () => {
 ...
 });
@@ -31,7 +31,7 @@ it('Renders the template with components - device offline', async () => {
 
 - In cases where the test modifies several fields, it adds comma and newline to each item citing the modified items. In the example, you can check the idea used;
 
-```javascript=
+```javascript
 it(`Renders the template with components - 
     device offline,
     is owner,
@@ -43,14 +43,14 @@ async () => {
 
 - Whenever necessary, try to reuse the variables declared in the tests, especially with regard to lists and objects, copying and changing only what is necessary. Example of copying an object;
 
-```javascript=
+```javascript
 const obj = { uid: 'uid', online: false };
 const copyObj = { ...obj, online: true } ;
 ```
 
 - Example of copying an object list;
 
-```javascript=
+```javascript
 const objList = [{ uid: 'uid', online: false }, { uid: 'uid', online: false }];
 const copyObjList = JSON.parse(JSON.stringify(objList));
 copyObjList[1].online = true;
@@ -63,7 +63,7 @@ This is a copy template that must be used in the ShellHub UI test project. In th
 
 Below is an example of code to apply the standard proposed by this document.
 
-```htmlembedded=
+```html
 <template>
   <fragment>
     <v-tooltip bottom>
@@ -148,7 +148,7 @@ Below is an example of code to apply the standard proposed by this document.
 </template>
 ```
 
-```javascript=
+```javascript
 <script>
 
 import {
@@ -250,7 +250,7 @@ export default {
 
 This component was chosen because it covers several tests that can be performed.
 
-```javascript=
+```javascript
 import Vuex from 'vuex';
 import { mount, createLocalVue } from '@vue/test-utils';
 import DeviceRename from '@/components/device/DeviceRename';
@@ -314,7 +314,7 @@ describe('DeviceRename', () => {
 
 ### Tests
 
-```javascript=
+```javascript
 ///////
 // Component Rendering
 //////
